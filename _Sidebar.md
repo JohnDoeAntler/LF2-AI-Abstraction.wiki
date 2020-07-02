@@ -1,2 +1,2 @@
 # Documentation
-- [Aimer](/JohnDoeAntler/LF2-AI-Abstraction/wiki/documentation/Aimer.md)
+- [Aimer](https://github.com/JohnDoeAntler/LF2-AI-Abstraction/wiki/Aimer)
