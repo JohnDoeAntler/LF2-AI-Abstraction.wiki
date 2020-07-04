@@ -11,6 +11,7 @@ it works on henry arrows, rudolf shuriken, denis D>A, ... etc.
 # Constructor
 
 It requires a parameter with datatype Entity to initialize the Aimer.
+
 ```angelscript
 Aimer(Entity@ pivot)
 ```
