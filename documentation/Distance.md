@@ -205,7 +205,7 @@ distance.total(1,1,1); // using custom formula: x + y + z
 
 ## toBoolean
 
-this function is the core function of this entire class, it will return the a boolean value result of determination function.
+this function is the core function of this entire class, it will return the boolean value result of previous calculation.
 
 ```angelscript
 // definition
