@@ -1,4 +1,4 @@
-A helper file that automatically include all files of this module.
+A helper file that automatically includes all files of this module.
 
 # Usage
 
