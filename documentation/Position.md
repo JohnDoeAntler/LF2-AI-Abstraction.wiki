@@ -186,7 +186,7 @@ position.getVz();
 
 ## isLeftOf
 
-return a boolean value of whether current object is to the left of specified object.
+return a boolean value of checking whether current object is to the left of specified object.
 
 ```angelscript
 isLeftOf(Position@ pos);
@@ -197,7 +197,7 @@ p1.isLeftOf(p2);
 
 ## isRightOf
 
-return a boolean value of whether current object is to the right of specified object.
+return a boolean value of checking whether current object is to the right of specified object.
 
 ```angelscript
 isRightOf(Position@ pos);
@@ -208,7 +208,7 @@ p1.isRightOf(p2);
 
 ## isTopOf
 
-return a boolean value of whether current object is to the top of specified object.
+return a boolean value of checking whether current object is to the top of specified object.
 
 ```angelscript
 isTopOf(Position@ pos);
@@ -219,7 +219,7 @@ p1.isTopOf(p2);
 
 ## isBottomOf
 
-return a boolean value of whether current object is to the bottom of specified object.
+return a boolean value of checking whether current object is to the bottom of specified object.
 
 ```angelscript
 isBottomOf(Position@ pos);
@@ -230,7 +230,7 @@ p1.isBottomOf(p2);
 
 ## isApproaching
 
-return a boolean value of whether current wrapped object is approaching (x-axis) to the specified object.
+return a boolean value of checking whether current wrapped object is approaching (x-axis) to the specified object.
 
 ```angelscript
 isApproaching(Position@ pos);
@@ -285,7 +285,7 @@ p1.distanceToBoundary();
 
 ## inRangeX (Not Recommended)
 
-return a boolean value of whether the specified object is in the given x-axis range of current object.
+return a boolean value of checking whether the specified object is in the given x-axis range of current object.
 
 ```angelscript
 inRangeX(Position@ pos, int val);
@@ -298,7 +298,7 @@ if (p1.inRangeX(p2, 50)) { // mocking character punching range
 
 ## inRangeY (Not Recommended)
 
-return a boolean value of whether the specified object is in the given y-axis range of current object.
+return a boolean value of checking whether the specified object is in the given y-axis range of current object.
 
 ```angelscript
 inRangeY(Position@ pos, int val);
@@ -311,7 +311,7 @@ if (p1.inRangeY(p2, 30)) { // mocking character punching range
 
 ## inRangeZ (Not Recommended)
 
-return a boolean value of whether the specified object is in the given z-axis range of current object.
+return a boolean value of checking whether the specified object is in the given z-axis range of current object.
 
 ```angelscript
 inRangeZ(Position@ pos, int val);
@@ -324,7 +324,7 @@ if (p1.inRangeZ(p2, 14)) { // mocking character punching range
 
 ## inProjectileRange (Not Recommended)
 
-return a boolean value of whether the specified object is in the given x-axis and z-axis range of current object.
+return a boolean value of checking whether the specified object is in the tangent scope of current object.
 
 ```angelscript
 inProjectileRange(Position@ pos, int x, int z);
