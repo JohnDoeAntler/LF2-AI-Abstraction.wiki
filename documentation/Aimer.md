@@ -4,8 +4,8 @@ it works on henry arrows, rudolf shuriken, denis D>A, ... etc.
 - [Constructor](#constructor)
 - [Properties](#properties)
 - [Methods](#methods)
-	- [autoAim](#autoaim)
-	- [isAiming](#isaiming)
+  - [autoAim](#autoaim)
+  - [isAiming](#isaiming)
 - [Snippets](#snippets)
 
 # Constructor
