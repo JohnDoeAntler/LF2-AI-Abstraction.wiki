@@ -55,7 +55,7 @@ you could wrap the target by just passing in the Info object.
 ```angelscript
 Entity(Info@ info);
 
-// examples:
+// examples
 Entity@ e1 = Entity(self);
 Entity@ e2 = Entity(target);
 ```
@@ -67,7 +67,7 @@ you could wrap the target by filling in the target's object number.
 ```angelscript
 Entity(int num);
 
-// examples:
+// examples
 Entity@ e1 = Entity(self.num);
 Entity@ e2 = Entity(target.num);
 ```
