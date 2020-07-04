@@ -254,6 +254,8 @@ p2.isLeaving(p1); // check whether p2 is escaping from p1
 
 return the distance between current wrapped object and specified object.
 
+further reading: [Distance](https://github.com/JohnDoeAntler/LF2-AI-Abstraction/wiki/Distance)
+
 ```angelscript
 distanceTo(Position@ pos);
 
@@ -264,6 +266,8 @@ p1.distanceTo(p2);
 ## distanceToSelf
 
 return the distance between current wrapped object and AI itself.
+
+further reading: [Distance](https://github.com/JohnDoeAntler/LF2-AI-Abstraction/wiki/Distance)
 
 ```angelscript
 distanceToSelf();
