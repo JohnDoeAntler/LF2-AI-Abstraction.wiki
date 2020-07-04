@@ -1,4 +1,4 @@
-An Info object wrapper, it is used to identify the object state in OOP way. It also extends the Position class thus it could also invoke position's member method.
+An Info object wrapper, it is used to identify the object state in OOP way. It also extends the [Position](https://github.com/JohnDoeAntler/LF2-AI-Abstraction/wiki/Position) class thus it could also invoke position's member method.
 
 - [Constructor](#constructor)
   - [Initializing via Info object](#initializing-via-info-object)
