@@ -48,6 +48,9 @@ Position@ p1 = Position(1, 1, 1);
 
 ## Initializing via Info object
 
+Usually, you should use [TargetLoader](https://github.com/JohnDoeAntler/LF2-AI-Abstraction/wiki/TargetLoader) to receive [Entity](https://github.com/JohnDoeAntler/LF2-AI-Abstraction/wiki/Entity) class which extends from Position.  
+Directly instantiating Position class is not recommended.
+
 ```angelscript
 Position(Info@ info);
 
@@ -57,6 +60,9 @@ Position@ p2 = Position(target);
 ```
 
 ## Initializing via object number
+
+Usually, you should use [TargetLoader](https://github.com/JohnDoeAntler/LF2-AI-Abstraction/wiki/TargetLoader) to receive [Entity](https://github.com/JohnDoeAntler/LF2-AI-Abstraction/wiki/Entity) class which extends from Position.  
+Directly instantiating Position class is not recommended.
 
 ```angelscript
 Position(int num);

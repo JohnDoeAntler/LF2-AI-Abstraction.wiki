@@ -21,6 +21,8 @@ A class that assists the calculation of distance and range determintion.
 
 # Constructor
 
+The recommended method to instantiate Position object: [click here](https://github.com/JohnDoeAntler/LF2-AI-Abstraction/wiki/Position#distanceto).
+
 ```angelscript
 Distance (Position@ pivot, Position@ target);
 ```

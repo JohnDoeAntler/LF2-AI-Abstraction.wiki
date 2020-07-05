@@ -52,6 +52,8 @@ An Info object wrapper, it is used to identify the object state in OOP way. It a
 
 you could wrap the target by just passing in the Info object.
 
+The recommended method to instantiate Entity object: [click here](https://github.com/JohnDoeAntler/LF2-AI-Abstraction/blob/master/examples/spamming_arrow_henry.as#L5-L10).
+
 ```angelscript
 Entity(Info@ info);
 
@@ -63,6 +65,8 @@ Entity@ e2 = Entity(target);
 ## Initializing via game number
 
 you could wrap the target by filling in the target's object number.
+
+The recommended method to instantiate Entity object: [click here](https://github.com/JohnDoeAntler/LF2-AI-Abstraction/blob/master/examples/spamming_arrow_henry.as#L5-L10).
 
 ```angelscript
 Entity(int num);
