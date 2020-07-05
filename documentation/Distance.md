@@ -52,7 +52,7 @@ it will return the predicted x-axis distance between pivot and specified target.
 
 ```angelscript
 // definition
-double getZ();
+double getX();
 
 // examples
 distance.getX();
@@ -64,7 +64,7 @@ it will return the predicted y-axis distance between pivot and specified target.
 
 ```angelscript
 // definition
-double getZ();
+double getY();
 
 // examples
 distance.getY();
